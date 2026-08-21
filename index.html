@@ -1,0 +1,147 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Week 1 Dashboard — Our World (Unit 3) | Pawin x Teacher Hasan</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Times New Roman",Times,serif;background:#F2F7FB;color:#1A2E3A;line-height:1.65;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+a{color:#007398;text-decoration:none}
+a:hover{color:#E67E22}
+.sn-header{background:#0E3A53;color:#fff;padding:10px 22px;display:flex;align-items:center;justify-content:space-between;font-size:11px;letter-spacing:.11em;text-transform:uppercase;border-bottom:3px solid #F39C12;position:sticky;top:0;z-index:99}
+.sn-footer{margin-top:40px;padding:14px 22px;border-top:1.5px solid #DFE8EF;display:flex;justify-content:space-between;font-size:9px;color:#5A6D80;font-style:italic;background:#fff;flex-wrap:wrap;gap:6px}
+.hero{background:linear-gradient(135deg,#0E3A53 0%,#13547A 55%,#007398 100%);color:#fff;padding:34px 28px 26px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-40px;top:-40px;width:220px;height:220px;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.18),transparent 70%);border-radius:50%;pointer-events:none}
+.hero h1{font-size:27px;line-height:1.15;font-weight:700;margin-bottom:6px}
+.hero h2{font-size:12.5px;font-weight:400;opacity:.92;letter-spacing:.05em}
+.hero .badge{display:inline-block;background:#F39C12;color:#0E3A53;padding:4px 10px;border-radius:999px;font-size:10px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;margin-bottom:12px}
+.nav-tabs{display:flex;gap:7px;flex-wrap:wrap;padding:12px 16px;background:#fff;border-bottom:1.5px solid #DFE8EF;position:sticky;top:42px;z-index:98}
+.nav-tabs a{padding:7px 13px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.03em;border:1.2px solid #DFE8EF;background:#F8FBFF;color:#0E3A53}
+.nav-tabs a.active{background:#0E3A53;color:#fff;border-color:#0E3A53;box-shadow:0 4px 12px rgba(14,58,83,.18)}
+.nav-tabs a.exam{background:#E67E22;color:#fff;border-color:#E67E22}
+.card{background:#fff;border:1.2px solid #DFE8EF;border-radius:14px;padding:18px 20px;box-shadow:0 6px 18px rgba(14,58,83,.06)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:860px){.grid2{grid-template-columns:1fr}.hero h1{font-size:22px}}
+.table-apa{width:100%;border-collapse:collapse;font-size:10.5px}
+.table-apa th{background:#0E3A53;color:#fff;text-align:left;padding:8px 10px;font-size:9px;letter-spacing:.06em;text-transform:uppercase}
+.table-apa td{padding:7px 10px;border-bottom:1px solid #E8EEF4;vertical-align:top}
+.table-apa tr:nth-child(even) td{background:#F2F7FB}
+.caption{font-size:8.5px;font-style:italic;color:#5A6D80;text-align:center;margin-top:6px}
+.figure{background:#fff;border:1.2px solid #DFE8EF;border-radius:12px;padding:12px;text-align:center}
+.figure img{max-width:100%;height:auto;border-radius:8px}
+.pill{display:inline-block;padding:3px 8px;border-radius:999px;font-size:9px;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+.pill-navy{background:#0E3A53;color:#fff}.pill-teal{background:#007398;color:#fff}.pill-orange{background:#F39C12;color:#0E3A53}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;font-weight:700;font-size:12px;border:none;cursor:pointer;transition:.18s}
+.btn-navy{background:#0E3A53;color:#fff}.btn-navy:hover{background:#123e5c;transform:translateY(-1px)}
+.btn-orange{background:#E67E22;color:#fff}.btn-orange:hover{background:#d9731c}
+.btn-ghost{background:#fff;border:1.5px solid #0E3A53;color:#0E3A53}
+.alert{padding:12px 14px;border-radius:10px;font-size:12px;display:flex;gap:10px;align-items:flex-start}
+.alert-blue{background:#E6F0F7;border:1.2px solid #B9D3E8;color:#0E3A53}
+.alert-amber{background:#FFF8E7;border:1.2px solid #F3D9A6;color:#5A3E0A}
+.timeline{display:flex;gap:0;border-radius:10px;overflow:hidden;border:1.2px solid #DFE8EF;margin:12px 0}
+.timeline div{flex:1;padding:10px 6px;text-align:center;font-size:9.5px;font-weight:700;color:#fff}
+</style>
+</head>
+<body>
+<header class="sn-header"><div><b>Springer Nature</b> &nbsp;|&nbsp; APA 7th &nbsp;-&nbsp; Times New Roman 10 &nbsp;-&nbsp; Week 1 Our World (Unit 3)</div><div style="font-size:9px;opacity:.9">Pawin x Teacher Hasan | 21 Aug 2026</div></header>
+<div class="hero">
+<span class="badge">Week 1 Package - Grade 8 Bilingual - Final Exam Prep</span>
+<h1>Our World (Unit 3) - Vivid Academic Dashboard</h1>
+<h2>Present Continuous &middot; DOSASCOMP &middot; Prepositions &nbsp;|&nbsp; Springer Nature | APA 7th &nbsp;|&nbsp; Times New Roman</h2>
+<div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+<a href="02_Question_Paper.html" class="btn btn-orange">Start Exam - 25 min</a>
+<a href="01_Live_Deck.html" class="btn btn-ghost" style="background:#fff">View Live Deck</a>
+</div>
+</div>
+<nav class="nav-tabs"><a href="index.html" class="active">Home Dashboard</a><a href="01_Live_Deck.html">Live Deck</a><a href="02_Question_Paper.html" class="exam">Question Paper</a><a href="03_Homework_Pack.html">Homework</a><a href="04_CheatSheet.html">Cheat Sheet</a><a href="05_AnswerKeys.html">Answer Keys</a><a href="06_Flipped_Assignment.html">Flipped</a></nav>
+<div style="max-width:1120px;margin:0 auto;padding:18px">
+<div class="alert alert-blue" style="margin-bottom:16px">
+<span style="font-size:18px">&#127919;</span>
+<div><b>Hello Pawin! Sawadee krab!</b> - This Week 1 hub turns your 6 PDFs + 18 slides into interactive, vivid HTML. Start with the <b>Flipped Assignment (20 min before class)</b>, then join the <b>Live Deck (90 min)</b>, then try the <b>Question Paper (25 min exam - 1 min / question)</b>. Everything is in <b>Times New Roman</b> with Springer Nature academic styling. <span style="color:#007398">Click any card below to open.</span></div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">
+<a href="01_Live_Deck.html" class="card" style="border-top:4px solid #0E3A53;text-decoration:none;color:inherit">
+<div class="pill pill-navy">18 Slides - 90 min</div>
+<h3 style="margin:8px 0 4px;color:#0E3A53">01 - Live Deck</h3>
+<p style="font-size:12px;color:#5A6D80">Interactive slide carousel with timelines, SmartArt, tables and teacher notes. Projector-ready + notes view.</p>
+<div style="margin-top:10px;display:flex;gap:6px;flex-wrap:wrap"><span class="pill pill-teal">Present Continuous</span><span class="pill pill-orange">DOSASCOMP</span></div>
+<img src="assets/fig_present_continuous.png" alt="present continuous" style="width:100%;border-radius:8px;margin-top:10px;border:1px solid #DFE8EF">
+</a>
+<a href="02_Question_Paper.html" class="card" style="border-top:4px solid #E67E22;text-decoration:none;color:inherit">
+<div class="pill pill-orange">EXAM - Timer - Auto-Grade</div>
+<h3 style="margin:8px 0 4px;color:#0E3A53">02 - In-Class Question Paper</h3>
+<p style="font-size:12px;color:#5A6D80"><b>20 marks - 25 questions - 25:00 timer (1 min / Q)</b> - Auto-grading + downloadable Word report with charts and feedback.</p>
+<div class="timeline"><div style="background:#0E3A53">A: 8m</div><div style="background:#007398">B: 10m</div><div style="background:#E67E22;color:#0E3A53">C: 7m</div></div>
+<div style="font-size:11px;color:#0E3A53;font-weight:700">Click to Start Exam -></div>
+</a>
+<a href="03_Homework_Pack.html" class="card" style="border-top:4px solid #007398;text-decoration:none;color:inherit">
+<div class="pill pill-teal">75 min - Poster + Grammar + Email</div>
+<h3 style="margin:8px 0 4px;color:#0E3A53">03 - Homework Pack</h3>
+<p style="font-size:12px;color:#5A6D80">Poster rubric, 12Q grammar, KET email 35-45 words with live counter and self-check.</p>
+<img src="assets/fig_dosascomp.png" alt="dosascomp" style="width:100%;border-radius:8px;margin-top:10px;border:1px solid #DFE8EF">
+</a>
+<a href="04_CheatSheet.html" class="card" style="border-top:4px solid #7D3C98;text-decoration:none;color:inherit">
+<div class="pill" style="background:#7D3C98;color:#fff">Laminate A4 - Double-sided</div>
+<h3 style="margin:8px 0 4px;color:#0E3A53">04 - Cheat Sheet</h3>
+<p style="font-size:12px;color:#5A6D80">4 uses + DOSASCOMP + possessives + prepositions - print-ready, colour-coded for final revision.</p>
+<div style="margin-top:8px;display:flex;gap:6px"><span style="flex:1;background:#E6F0F7;padding:8px;border-radius:8px;text-align:center;font-size:11px"><b>SIDE A</b><br>Present Continuous</span><span style="flex:1;background:#FFF8E7;padding:8px;border-radius:8px;text-align:center;font-size:11px"><b>SIDE B</b><br>DOSASCOMP</span></div>
+</a>
+<a href="05_AnswerKeys.html" class="card" style="border-top:4px solid #C0392B;text-decoration:none;color:inherit">
+<div class="pill" style="background:#C0392B;color:#fff">Teacher Only - Confidential</div>
+<h3 style="margin:8px 0 4px;color:#0E3A53">05 - Answer Keys</h3>
+<p style="font-size:12px;color:#5A6D80">Full solutions + scoring bands (17-20 Excellent) + Bloom alignment. Password: <code>hasan2026</code></p>
+<img src="assets/fig_allocation.png" alt="allocation" style="width:100%;border-radius:8px;margin-top:10px;border:1px solid #DFE8EF">
+</a>
+<a href="06_Flipped_Assignment.html" class="card" style="border-top:4px solid #2ECC71;text-decoration:none;color:inherit">
+<div class="pill" style="background:#2ECC71;color:#0E3A53">20 min - Before Live</div>
+<h3 style="margin:8px 0 4px;color:#0E3A53">06 - Flipped Assignment</h3>
+<p style="font-size:12px;color:#5A6D80">Video + reading + 3 real items + 3Q self-check. Send 48h before - saves 25 min lecture.</p>
+<div style="margin-top:10px;font-size:11px;background:#E8F8F0;padding:8px;border-radius:8px">Bring: sheet + 3 items + phone + pen + highlighter</div>
+</a>
+</div>
+<div class="grid2" style="margin-top:18px">
+<div class="card">
+<h3 style="color:#0E3A53;font-size:14px">Time and Bloom Allocation (APA Figure 2)</h3>
+<p class="caption" style="text-align:left">Figure 1. 90-min live distribution + Bloom taxonomy</p>
+<img src="assets/fig_allocation.png" alt="allocation" style="width:100%;border-radius:10px;border:1px solid #DFE8EF;margin-top:8px">
+<canvas id="timeChart" height="180"></canvas>
+<p class="caption">Chart 1. Interactive - 90-min blueprint (Chart.js)</p>
+</div>
+<div class="card">
+<h3 style="color:#0E3A53;font-size:14px">How to Use - Flipped Timeline</h3>
+<div style="display:flex;flex-direction:column;gap:10px;margin-top:10px">
+<div style="display:flex;gap:10px;align-items:center"><span class="pill pill-navy">T-48h</span><span style="font-size:12px"><b>Send</b> 06 Flipped + 04 Cheat (preview) + video link. Bring 3 bag items.</span></div>
+<div style="display:flex;gap:10px;align-items:center"><span class="pill pill-teal">Live 90m</span><span style="font-size:12px">Slides 01 + Worksheet 02 (A/B/C). Collect before Exit Ticket.</span></div>
+<div style="display:flex;gap:10px;align-items:center"><span class="pill pill-orange">Home 75m</span><span style="font-size:12px">03 Homework: Poster 40m + Grammar 20m + Email 15m.</span></div>
+<div style="display:flex;gap:10px;align-items:center"><span class="pill" style="background:#7D3C98;color:#fff">Next</span><span style="font-size:12px">Collect poster, discuss Slide 15 errors, preview Week 2 (Past Perfect, would).</span></div>
+</div>
+<div class="alert alert-amber" style="margin-top:12px;font-size:11px"><span>&#128424;</span><div><b>Print checklist (Saturday):</b> Deck handout 6/page - 02 Worksheet x1 double-sided colour - 03 Homework + poster A4 - 04 Cheat laminate colour - Keep 05 on tablet.</div></div>
+<table class="table-apa" style="margin-top:12px">
+<tr><th>#</th><th>File</th><th>Pages</th><th>Purpose</th></tr>
+<tr><td>01</td><td>Live Deck</td><td>18 slides</td><td>90-min blueprint</td></tr>
+<tr><td>02</td><td>Question Paper</td><td>4 p - 20 marks</td><td>In-class exam</td></tr>
+<tr><td>03</td><td>Homework</td><td>3 p - 75 min</td><td>Take-home</td></tr>
+<tr><td>04</td><td>Cheat Sheet</td><td>2 p - A4</td><td>Laminate</td></tr>
+<tr><td>05</td><td>Answer Keys</td><td>1 p</td><td>Teacher only</td></tr>
+<tr><td>06</td><td>Flipped</td><td>1 p - 20 min</td><td>Pre-session</td></tr>
+</table>
+<p class="caption">Table 1. Package contents (APA 7th booktabs)</p>
+</div>
+</div>
+<div class="card" style="margin-top:18px;background:linear-gradient(135deg,#0E3A53,#007398);color:#fff;border:none">
+<h3 style="font-size:15px">Design for Pawin - Grade 8 Thai Bilingual</h3>
+<p style="font-size:12px;opacity:.92;margin-top:6px">Vivid but academic: navy/teal/orange Springer palette, rounded cards, SmartArt pyramids, timelines, maps, and friendly Thai-English hints. All body text is <b>Times New Roman</b> with APA 7th captions. Icons are emoji + SVG so they print in colour. Need help? Message Teacher Hasan before Friday. &nbsp; <span style="background:#fff;color:#0E3A53;padding:2px 8px;border-radius:999px;font-size:10px;font-weight:700">Su Su krab Pawin!</span></p>
+</div>
+</div>
+<footer class="sn-footer"><span>Week 1 Package - Pawin - Teacher Hasan - Springer Nature | APA 7th</span><span>Times New Roman 10 - Grade 8 Bilingual - 21 Aug 2026</span></footer>
+<script>
+(function(){
+var ctx=document.getElementById("timeChart");
+if(ctx){new Chart(ctx,{type:"doughnut",data:{labels:["Warm-Up 0-10m","Present Cont. 10-35m","DOSASCOMP 35-60m","Directions 60-80m","Wrap 80-90m"],datasets:[{data:[10,25,25,20,10],backgroundColor:["#0E3A53","#007398","#F39C12","#E67E22","#95A5B6"],borderWidth:2,borderColor:"#fff"}]},options:{responsive:true,plugins:{legend:{position:"bottom",labels:{font:{family:"Times New Roman",size:10}}}}}});}
+})();
+</script>
+</body>
+</html>
